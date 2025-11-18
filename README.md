@@ -54,19 +54,3 @@ gcc -Wall -Wextra -std=c11 *.c -o demo && ./demo
 
 Open `data/sample-telemetry.jsonl` to inspect representative console output. This is
 useful when validating your hardware wiring or cloud logging pipeline.
-
-## Additional Notes (Legacy Content)
-
-# Electronics Practice Test (IoT Fundamentals)
-
-- Course: Electronics Practice Test
-- Author: Ashraf S A AlMadhoun
-- Link: https://www.udemy.com/course/electronics-practice-test/?couponCode=JULYMAXDICOUNT
-
-## Overview
-
-Quick review questions covering electronics fundamentals relevant to IoT hardware.
-
-## Purchase With Discount
-
-Enroll via the link above to get a discounted price and strengthen your electronics fundamentals.
