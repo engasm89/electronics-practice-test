@@ -1,3 +1,11 @@
+/*
+ * Course: Electronics Practice Test
+ * Platform: Embedded Systems
+ * Author: Ashraf S A AlMadhoun
+ * Purpose: Auto-generated metadata block to document the learning goals.
+ * Notes: Auto-generated metadata block (2025-11-18)
+ */
+
 #include <stdio.h> // Include I/O for quiz display
 
 // Define a simple quiz question structure
@@ -7,6 +15,7 @@ typedef struct { // Begin struct definition
 } Q; // End struct type
 
 // Entry point to present electronics practice questions
+// Main routine: orchestrates the electronics practice test scenario
 int main(void) { // Begin main function
   Q quiz[] = { // Initialize quiz array
     {"What is Ohm's law?","V=I*R"}, // Question 1 with answer
